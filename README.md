@@ -19,7 +19,7 @@ with SQL, R and Python.
 
 ## Links
 
-- Portfolio: (enlace de Vercel, lo añadimos al publicar)
+- Portfolio: maripas-portfolio.vercel.app
 - LinkedIn: https://www.linkedin.com/in/maripasalgadofer
 - GitHub: https://github.com/MaripasSalgado
 
